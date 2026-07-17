@@ -2,7 +2,7 @@
   "private": false,
   "displayName": "Tecomat",
   "name": "homebridge-platform-tecomat",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Homebridge dynamic platform plugin for Teco / Tecomat iFoxtrot PLCs — auto-discovers jalousie blocks and exposes them as HomeKit window coverings.",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tmeinlschmidt/homebridge-platform-tecomat#readme",
@@ -19,7 +19,7 @@
   },
   "engines": {
     "node": "^20.18.0 || ^22.10.0 || ^24.0.0",
-    "homebridge": "^1.8.0 || ^2.0.0-beta.0"
+    "homebridge": "^1.8.0 || ^2.0.0"
   },
   "main": "dist/index.js",
   "files": [
@@ -52,7 +52,7 @@
     "@types/node": "^22.19.17",
     "eslint": "^9.39.4",
     "globals": "^16.5.0",
-    "homebridge": "^1.8.0",
+    "homebridge": "^2.1.1",
     "jest": "^29.7.0",
     "nodemon": "^2.0.13",
     "rimraf": "^3.0.2",
